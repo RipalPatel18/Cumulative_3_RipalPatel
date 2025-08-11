@@ -1,0 +1,105 @@
+﻿@model Cumulative_3_RipalPatel.Models.Teacher
+
+@{
+    ViewData["Title"] = "Update Teacher";
+}
+
+<h2>Update Teacher: @Model.TeacherFname @Model.TeacherLname</h2>
+
+<form id="updateForm" method="post">
+    <div class="form-group">
+        <label for="TeacherFname">First Name:</label>
+        <input type="text" class="form-control" id="TeacherFname" name="TeacherFname" value="@Model.TeacherFname" required />
+    </div>
+
+    <div class="form-group">
+        <label for="TeacherLname">Last Name:</label>
+        <input type="text" class="form-control" id="TeacherLname" name="TeacherLname" value="@Model.TeacherLname" required />
+    </div>
+
+    <div class="form-group">
+        <label for="EmployeeNumber">Employee Number:</label>
+        <input type="text" class="form-control" id="EmployeeNumber" name="EmployeeNumber" value="@Model.EmployeeNumber" />
+    </div>
+
+    <div class="form-group">
+        <label for="HireDate">Hire Date:</label>
+        <input type="date" class="form-control" id="HireDate" name="HireDate" value="@Model.HireDate.ToString("yyyy-MM-dd")" required />
+    </div>
+
+    <div class="form-group">
+        <label for="Salary">Salary:</label>
+        <input type="number" class="form-control" id="Salary" name="Salary" value="@Model.Salary" required />
+    </div>
+
+    <button type="button" onclick="submitForm()" class="btn btn-primary mt-3">Update Teacher</button>
+</form>
+
+@section Scripts {
+    <script>
+        function submitForm() {
+            // Client-side initiative mark validation
+            const fname = document.getElementById('TeacherFname').value;
+            const hireDateInput = document.getElementById('HireDate').value;
+            const hireDate = new Date(hireDateInput);
+            const salary = parseFloat(document.getElementById('Salary').value);
+
+            let isValid = true;
+            let errorMessage = '';
+
+            if (fname.trim() === '') {
+                errorMessage += "Teacher Name cannot be empty.\n";
+                isValid = false;
+            }
+
+            if (hireDate > new Date()) {
+                errorMessage += "Hire Date cannot be in the future.\n";
+                isValid = false;
+            }
+
+            if (salary < 0) {
+                errorMessage += "Salary cannot be less than zero.\n";
+                isValid = false;
+            }
+
+            if (!isValid) {
+                alert(errorMessage);
+                return; // Stop the function
+            }
+
+            // If validation passes, construct the data and send the PUT request via AJAX
+            const data = {
+                TeacherId: @Model.TeacherId,
+                TeacherFname: fname,
+                TeacherLname: document.getElementById('TeacherLname').value,
+                EmployeeNumber: document.getElementById('EmployeeNumber').value,
+                HireDate: hireDateInput,
+                Salary: salary
+            };
+
+            fetch('/api/TeacherAPI/@Model.TeacherId', {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => {
+                if (response.ok) {
+                    alert('Teacher updated successfully!');
+                    window.location.reload(); // Reload the page to show updated info
+                } else if (response.status === 400) {
+                    response.text().then(text => alert(`Error: ${text}`));
+                } else if (response.status === 404) {
+                    alert('Error: Teacher not found.');
+                } else {
+                    alert('An error occurred during the update.');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('A network error occurred.');
+            });
+        }
+    </script>
+}

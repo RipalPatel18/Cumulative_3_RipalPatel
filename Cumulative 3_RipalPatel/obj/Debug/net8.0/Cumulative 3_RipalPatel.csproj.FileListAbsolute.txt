@@ -1,0 +1,63 @@
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\appsettings.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.staticwebassets.runtime.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.staticwebassets.endpoints.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.exe
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.deps.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.runtimeconfig.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Cumulative 3_RipalPatel.pdb
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Google.Protobuf.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\MySql.Data.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.csproj.AssemblyReference.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.AssemblyInfoInputs.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.AssemblyInfo.cs
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.csproj.CoreCompileInputs.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.RazorAssemblyInfo.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.RazorAssemblyInfo.cs
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\scopedcss\bundle\Cumulative 3_RipalPatel.styles.css
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\scopedcss\projectbundle\Cumulative 3_RipalPatel.bundle.scp.css
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets\msbuild.Cumulative 3_RipalPatel.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets\msbuild.Cumulative 3_RipalPatel.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets\msbuild.build.Cumulative 3_RipalPatel.props
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Cumulative 3_RipalPatel.props
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Cumulative 3_RipalPatel.props
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulati.925967A0.Up2Date
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\refint\Cumulative 3_RipalPatel.dll
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.pdb
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\Cumulative 3_RipalPatel.genruntimeconfig.cache
+C:\Users\ripal\source\repos\Cumulative 3_RipalPatel\Cumulative 3_RipalPatel\obj\Debug\net8.0\ref\Cumulative 3_RipalPatel.dll
