@@ -6,7 +6,7 @@ The goal is to implement full **CRUD** operations.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 This project connects an **ASP.NET Core** application to a **MySQL School Database**.  
 It includes:
 - An **API Controller** for updating teacher data via HTTP PUT requests.
@@ -16,7 +16,7 @@ It includes:
 
 ---
 
-## ✨ Features
+## Features
 - **CRUD** on `Teachers` table.
 - **Update Teacher** functionality in both **API** and **MVC**.
 - Client-side validation for:
